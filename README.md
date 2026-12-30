@@ -5,7 +5,7 @@
 
 I build products for learning: a 3D city where people practise programming, security labs that are safe to break, and lessons that open from a QR code. I work mainly in TypeScript, from the React interface to the NestJS API and the PostgreSQL schema. I also mentor frontend students at IT Live Academy in Gulistan, Uzbekistan.
 
-**[LinkedIn](https://www.linkedin.com/in/shohrukh-ermanov-78a4bb25b)** · **[Projects](#featured-projects)** · **[All repositories](https://github.com/ShohruhErmanov?tab=repositories)**
+**[LinkedIn](https://www.linkedin.com/in/shohruhermanov)** · **[Projects](#featured-projects)** · **[All repositories](https://github.com/ShohruhErmanov?tab=repositories)**
 
 ## Featured projects
 
@@ -85,4 +85,4 @@ Solve one real problem first. Keep rules that matter on the server. Write down d
 - **Experience:** Frontend Mentor and web developer, IT Live Academy.
 - **Collaboration:** CodeArena is a two-person project, and I contributed to the team project [ILS](https://github.com/ravshanbekh/ILS/pull/1).
 
-Want to talk about a product, a course or a collaboration? Write to me on [LinkedIn](https://www.linkedin.com/in/shohrukh-ermanov-78a4bb25b).
+Want to talk about a product, a course or a collaboration? Write to me on [LinkedIn](https://www.linkedin.com/in/shohruhermanov).
